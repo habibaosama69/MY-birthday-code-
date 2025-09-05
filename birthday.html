@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Birthday Animation</title>
+<style>
+  body {
+    margin: 0; 
+    background: linear-gradient(135deg, #5C4033, #5C4033 100%);
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+  }
+  .container {
+    text-align: center;
+    background:#D2B38C;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px #D2B38C;
+    max-width: 600px;
+  }
+  h1 {
+    color: black;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    animation: bounce 1.5s infinite alternate;
+  }
+  @keyframes bounce {
+    0% { transform: translateY(0);}
+    100% { transform: translateY(-15px);}
+  }
+  video {
+    width: 40%;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px #D2B38C;
+  }
+  audio {
+    width: 40%;
+    outline: none;
+  }
+  .btn {
+    margin-top: 1rem;
+    background:#D2B38C;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  .btn:hover {
+    background: #5C4033;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Happy Birthday to me !💕💕💕💕</h1>
+    <h4>Today is my birthday ✨🤎
+A whole year has passed filled with laughter and tears, exhaustion and joy…  
+And today, I’m stepping into a new year, asking God to make it calmer, kinder, and gentler on my heart.  
+I pray for a year full of peace, love, and the successes I’ve been waiting for.  
+Happy birthday to me… and cheers to always trying, no matter what.✨🤎</h4>
+    <video id="birthdayVideo" controls>
+      <source src="./WhatsApp Video 2025-09-05 at 16.48.46_f2355091.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <audio id="birthdayAudio" controls>
+      <source src="/WhatsApp Audio 2025-09-05 at 23.30.31_7f6d601c.waptt.opus" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+    <button class="btn" onclick="playMedia()">Play All</button>
+  </div>
+   <video id="birthdayVideo" controls>
+      <source src="./WhatsApp Audio 2025-09-05 at 23.30.31_7f6d601c.waptt.opus" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+<script>
+  const video = document.getElementById('birthdayVideo');
+  const audio = document.getElementById('birthdayAudio');
+
+  function playMedia() {
+    video.play();
+    audio.play();
+  }
+</script>
+</body>
+</html>
